@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blanc · Waitlist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="content">
+            <div class="logo">Blanc</div>
+            <div class="tagline">Market • Power • Politics</div>
+            <div class="divider"></div>
+            <div class="description">
+                Intelligence for the new class.<br> Built in Aleppo, for the world.
+            </div>
+            <form id="waitlist-form">
+                <input type="email" id="email" placeholder="Email address" required>
+                <button type="submit">Join the waitlist →</button>
+            </form>
+            <div class="footer">
+                <span class="location">Aleppo — Global</span>
+                <span class="status">Under construction</span>
+            </div>
+        </div>
+    </div>
+    <script>
+        // Simple form submission (you can connect to a Google Form or backend later)
+        document.getElementById('waitlist-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+            // Replace with your actual waitlist endpoint
+            alert(`Thank you, ${email}. You're on the list.`);
+            // Optionally, redirect or clear form
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>
